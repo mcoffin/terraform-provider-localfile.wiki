@@ -1,0 +1,1 @@
+`terraform-provider-localfile`, like many Go applications, is installable simply via the command `go get github.com/mcoffin/terraform-provider-localfile`.
